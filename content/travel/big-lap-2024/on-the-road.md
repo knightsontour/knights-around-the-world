@@ -28,4 +28,4 @@ To my delight, Greg brought out the Cornhole for a semi-competitive game. We pla
 So, in summary, a very busy, emotional and enjoyable start to our around Australia tour.
 
 ---
-← [← Previous](/travel/big-lap-2024/whats-with-knight-riders/) · Contents · [Next →](/travel/big-lap-2024/panel-vans-panel-vans-and-more-panel-vans/)
+← [← Previous](/travel/big-lap-2024/whats-with-knight-riders/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/panel-vans-panel-vans-and-more-panel-vans/)

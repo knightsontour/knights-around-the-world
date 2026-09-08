@@ -19,4 +19,4 @@ The passing years don't treat any of us well, but they have absolutely clobbered
 ![img_3274.jpg](/assets/img_3274.jpg)
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/through-the-valley-of-death/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/vegas/)
+← [← Previous](/travel/knights-around-the-world-2017-18/through-the-valley-of-death/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/vegas/)

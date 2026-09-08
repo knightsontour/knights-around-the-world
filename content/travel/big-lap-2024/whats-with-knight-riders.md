@@ -22,4 +22,4 @@ Fortunately, a very dear and long-time friend of ours (thanks Andrew!) is a tale
 ![image_1742030792_1244730841.webp](/assets/image_1742030792_1244730841.webp)
 
 ---
-← [← Previous](/travel/big-lap-2024/welcome/) · Contents · [Next →](/travel/big-lap-2024/on-the-road/)
+← [← Previous](/travel/big-lap-2024/welcome/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/on-the-road/)

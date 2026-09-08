@@ -28,4 +28,4 @@ Verdict? *A bit on the thin side. Acceptable texture. Shallow on taste. Did the 
 Let’s hope things improve in Kakadu or Darwin.
 
 ---
-← [← Previous](/travel/big-lap-2024/wrangling-wordpress/) · Contents · [Next →](/travel/big-lap-2024/weekly-weigh-ins/)
+← [← Previous](/travel/big-lap-2024/wrangling-wordpress/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/weekly-weigh-ins/)

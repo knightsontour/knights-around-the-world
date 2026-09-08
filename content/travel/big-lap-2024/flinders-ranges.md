@@ -202,4 +202,4 @@ To finish up, here are our top tips for visiting …
 Everyone should see this special place at some stage, so start planning your trip now!
 
 ---
-← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-three-middlings-and-an-exceptional/) · Contents · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-four-more/)
+← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-three-middlings-and-an-exceptional/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-four-more/)

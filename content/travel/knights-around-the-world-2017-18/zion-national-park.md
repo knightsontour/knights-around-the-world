@@ -25,4 +25,4 @@ Unfortunately, due to the time of year, Katelyn wasn't able to do the horse trai
 We then arrived in Bryce Canyon National Park on dark, but got a good look at the different style of rock formations in this area on our way in. While there are some similarities to Zion National Park, the formations are very unique in their own way. We'll get a chance to see them up close tomorrow — including an early morning trip to watch the sunrise over Bryce Canyon!
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/vegas/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/bryce-canyon-national-park/)
+← [← Previous](/travel/knights-around-the-world-2017-18/vegas/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/bryce-canyon-national-park/)

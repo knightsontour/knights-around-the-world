@@ -17,4 +17,4 @@ The real test is about to come for them though, with a 12 hour long haul to San 
 ![img_3126.jpg](/assets/img_3126.jpg)
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/here-we-go/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/safely-in-san-fran/)
+← [← Previous](/travel/knights-around-the-world-2017-18/here-we-go/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/safely-in-san-fran/)

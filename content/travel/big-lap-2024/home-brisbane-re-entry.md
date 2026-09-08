@@ -27,4 +27,4 @@ After this excitement of arriving home, we started mentally processing our re-en
 Living in a house again is great. Comfortable lounges, big cupboards, big TV, plenty of space, and the house doesn’t rock around as you move through it. But part of us still already misses the simplicity of life on the road, however that can wait a while now. We’re just glad to be home!
 
 ---
-← [← Previous](/travel/big-lap-2024/big-lap-academy-awards/) · Contents · [Next →](/travel/big-lap-2024/big-lap-by-the-numbers/)
+← [← Previous](/travel/big-lap-2024/big-lap-academy-awards/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/big-lap-by-the-numbers/)

@@ -45,4 +45,4 @@ After that, Nicole had the chance to have a swim, a nice lunch, and a Northern S
 Happy birthday Nicole!
 
 ---
-← [← Previous](/travel/big-lap-2024/yellow-water-billabong-amazing/) · Contents · [Next →](/travel/big-lap-2024/sunrise-stutter/)
+← [← Previous](/travel/big-lap-2024/yellow-water-billabong-amazing/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/sunrise-stutter/)

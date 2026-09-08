@@ -33,4 +33,4 @@ Anyway, across visits to Palmerston and Darwin two days either side of our Berry
 It’s nice to be back in civilisation.
 
 ---
-← [← Previous](/travel/big-lap-2024/crocodile-less-at-cahills-crossing/) · Contents · [Next →](/travel/big-lap-2024/knight-riders-on-tour-blog-v1-1-update/)
+← [← Previous](/travel/big-lap-2024/crocodile-less-at-cahills-crossing/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/knight-riders-on-tour-blog-v1-1-update/)

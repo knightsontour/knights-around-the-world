@@ -44,4 +44,4 @@ Now to the podium …
 Thanks all for playing along and following my sausage roll exploits. You’ve been great!
 
 ---
-← [← Previous](/travel/big-lap-2024/wining-and-dining-in-the-clare-and-barossa-valleys-plus-the-adelaide-hills/) · Contents · [Next →](/travel/big-lap-2024/calm-before-the-final-leg/)
+← [← Previous](/travel/big-lap-2024/wining-and-dining-in-the-clare-and-barossa-valleys-plus-the-adelaide-hills/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/calm-before-the-final-leg/)

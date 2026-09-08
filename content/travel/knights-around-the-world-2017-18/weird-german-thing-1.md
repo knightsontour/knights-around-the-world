@@ -22,4 +22,4 @@ Over the next three days in Germany I found that just about everywhere charges f
 Overall, I'm about as big a fan of paying to use the toilet as I was of having to give people extra money in tips in the USA. I would almost go so far as to say that charging people to go to the toilet is verging on a human rights violation. Perhaps I'm exaggerating. Regardless, anyone visiting Germany: keep at least one Euro in your pocket at all times.
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/the-big-apple-part-2/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/deutschland-deutschland/)
+← [← Previous](/travel/knights-around-the-world-2017-18/the-big-apple-part-2/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/deutschland-deutschland/)

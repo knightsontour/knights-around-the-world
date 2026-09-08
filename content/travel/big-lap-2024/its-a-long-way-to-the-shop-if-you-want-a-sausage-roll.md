@@ -19,4 +19,4 @@ A solid 8.5.
 So we will see how often I weaken over the next 9 months. Perhaps we have a sweep to guess my sausage roll count by the time we get back?
 
 ---
-← [← Previous](/travel/big-lap-2024/panel-vans-panel-vans-and-more-panel-vans/) · Contents · [Next →](/travel/big-lap-2024/technical-issues/)
+← [← Previous](/travel/big-lap-2024/panel-vans-panel-vans-and-more-panel-vans/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/technical-issues/)

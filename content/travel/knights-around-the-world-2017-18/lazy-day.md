@@ -23,4 +23,4 @@ Because they wouldn't let us pay a supplement to have three of us in the one roo
 Off to Yosemite tomorrow!
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/weird-american-thing-2/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/yosemite-a-paradise-on-earth/)
+← [← Previous](/travel/knights-around-the-world-2017-18/weird-american-thing-2/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/yosemite-a-paradise-on-earth/)

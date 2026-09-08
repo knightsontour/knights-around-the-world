@@ -326,4 +326,4 @@ In terms of their sausage roll offering …
 </table>
 
 ---
-← [← Previous](/travel/big-lap-2024/flinders-ranges/) · Contents · [Next →](/travel/big-lap-2024/wining-and-dining-in-the-clare-and-barossa-valleys-plus-the-adelaide-hills/)
+← [← Previous](/travel/big-lap-2024/flinders-ranges/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/wining-and-dining-in-the-clare-and-barossa-valleys-plus-the-adelaide-hills/)

@@ -22,4 +22,4 @@ So, as an example, on the first night of the tour we had one drink in the bar ar
 I'm not a fan of the tipping / gratuity system, and I never will be. But, as they say, when in Rome do as the Romans do. So we will … reluctantly.
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/yosemite-a-paradise-on-earth/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/on-the-road-again/)
+← [← Previous](/travel/knights-around-the-world-2017-18/yosemite-a-paradise-on-earth/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/on-the-road-again/)

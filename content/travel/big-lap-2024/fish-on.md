@@ -53,4 +53,4 @@ So, in summary, it was a fantastic day. I found estuary fishing a little dull be
 Fishing Tour – Broome
 
 ---
-← [← Previous](/travel/big-lap-2024/go-ne-west/) · Contents · [Next →](/travel/big-lap-2024/camels-sunsets-and-sunrises-on-cable-beach/)
+← [← Previous](/travel/big-lap-2024/go-ne-west/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/camels-sunsets-and-sunrises-on-cable-beach/)

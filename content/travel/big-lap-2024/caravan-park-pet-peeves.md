@@ -32,4 +32,4 @@ So, for your reading enjoyment, here are our *Caravan Park Pet Peeves* …
 Having said all of that, we really have enjoyed our time staying in all these caravan parks. You get a real sense of community when staying in them, and lots of friendly people with plenty of time for a friendly chat. But, like everything, there are highs and lows.
 
 ---
-← [← Previous](/travel/big-lap-2024/update-from-the-road/) · Contents · [Next →](/travel/big-lap-2024/moving-through-victoria/)
+← [← Previous](/travel/big-lap-2024/update-from-the-road/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/moving-through-victoria/)

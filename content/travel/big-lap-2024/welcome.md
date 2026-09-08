@@ -27,4 +27,4 @@ So, sit back and enjoy the blog as we share with you our Gap Year travels from t
 ![image_1742030792_1072157424.webp](/assets/image_1742030792_1072157424.webp)
 
 ---
-← Back to contents · [Next →](/travel/big-lap-2024/whats-with-knight-riders/)
+← [Back to contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/whats-with-knight-riders/)

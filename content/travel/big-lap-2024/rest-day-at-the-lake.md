@@ -31,4 +31,4 @@ And what a beautiful sunset over the lake we had yesterday afternoon.
 It’s been great just catching up on things on our rest day. We’ll need to book in more of these as we keep heading West.
 
 ---
-← [← Previous](/travel/big-lap-2024/technical-issues/) · Contents · [Next →](/travel/big-lap-2024/the-map/)
+← [← Previous](/travel/big-lap-2024/technical-issues/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/the-map/)

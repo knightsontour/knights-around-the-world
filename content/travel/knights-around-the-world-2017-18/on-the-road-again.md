@@ -23,4 +23,4 @@ When we arrived in Bakersfield I had a quick look through the Costco across the 
 Then we all went out for dinner at a Mexican restaurant. The waiter was a bit obsessed with languages, and was taking advantage of the presence of Fabio from Switzerland to polish up on his German. He also speaks or is learning Spanish, English, Arabic and Hindi. Plus he plays guitar and paints. Just a little bit talented.
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/weird-american-thing-3/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/through-the-valley-of-death/)
+← [← Previous](/travel/knights-around-the-world-2017-18/weird-american-thing-3/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/through-the-valley-of-death/)

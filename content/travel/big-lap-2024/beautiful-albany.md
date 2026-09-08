@@ -71,4 +71,4 @@ And finally, for something a bit different, we visited [Chainsaw Sculpture Drive
 So, all in all, we had an excellent time in Albany and will certainly be back again sometime in the future.
 
 ---
-← [← Previous](/travel/big-lap-2024/sick-in-margaret-river/) · Contents · [Next →](/travel/big-lap-2024/esperance-beaches-a-bakery-and-a-brewery/)
+← [← Previous](/travel/big-lap-2024/sick-in-margaret-river/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/esperance-beaches-a-bakery-and-a-brewery/)

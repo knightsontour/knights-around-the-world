@@ -23,4 +23,4 @@ We will be heading into places like Katherine Gorge and Kakadu over the next wee
 PS You will have noticed a new look and feel on the website. I hope you like it.
 
 ---
-← [← Previous](/travel/big-lap-2024/pleasure-and-pain-in-the-top-end/) · Contents · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-update/)
+← [← Previous](/travel/big-lap-2024/pleasure-and-pain-in-the-top-end/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-update/)

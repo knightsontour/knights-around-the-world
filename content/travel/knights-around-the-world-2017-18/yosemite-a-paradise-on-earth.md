@@ -31,4 +31,4 @@ The next morning was an hour and a half drive into Yosemite Valley. The scenery 
 ![b280236.jpg](/assets/b280236.jpg)
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/lazy-day/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/weird-american-thing-3/)
+← [← Previous](/travel/knights-around-the-world-2017-18/lazy-day/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/weird-american-thing-3/)

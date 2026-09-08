@@ -31,4 +31,4 @@ Smoking joints is technically illegal, however seems to be readily accepted beha
 At the conclusion of the tour, we were dropped at Union Square where the crowds for the Black Friday sales were something to behold. We did a quick bit of clothes shopping before retiring to our last night at the Hilton to rest from a busy day. Our long tour starts tomorrow, which we're really looking forward to.
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/happy-thanksgiving-day/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/weird-american-thing-2/)
+← [← Previous](/travel/knights-around-the-world-2017-18/happy-thanksgiving-day/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/weird-american-thing-2/)

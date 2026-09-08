@@ -13,4 +13,4 @@ image: "/assets/image1.jpg"
 ![image1.jpg](/assets/image1.jpg)
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/we-have-left-the-country/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/land-of-the-long-grey-cloud/)
+← [← Previous](/travel/knights-around-the-world-2017-18/we-have-left-the-country/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/land-of-the-long-grey-cloud/)

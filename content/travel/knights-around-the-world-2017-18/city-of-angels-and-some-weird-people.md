@@ -49,4 +49,4 @@ I also got very excited when I saw some billboards for the new Star Wars movie, 
 During the day I had been trying to find out how and when to get to the airport the following morning to make our 6:15am flight to Minneapolis. It soon became apparent that we had an early start ahead of us — a 2:30am pick up! So there we were, in the hotel car park, saying goodbye to the group we had spent the past 14 days seeing all sorts of amazing sights across this enigmatic country — and the end of the first chapter of Knights Around the World …
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/san-diego/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/weird-american-thing-4/)
+← [← Previous](/travel/knights-around-the-world-2017-18/san-diego/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/weird-american-thing-4/)

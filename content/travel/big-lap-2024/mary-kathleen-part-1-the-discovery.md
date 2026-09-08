@@ -41,4 +41,4 @@ Anyway, you can now free camp in the abandoned town. It’s a wonderful location
 And on our first night we ran into a couple (Anne and Mick) from the Hunter Valley we had camped next to in Winton. They are on their way to see their sons in Darwin and were a wealth of knowledge on where to stay in our coming weeks. We had a few cold drinks around a fire with them, which was a great way to end the day.
 
 ---
-← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard/) · Contents · [Next →](/travel/big-lap-2024/mary-kathleen-part-2-the-trek/)
+← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/mary-kathleen-part-2-the-trek/)

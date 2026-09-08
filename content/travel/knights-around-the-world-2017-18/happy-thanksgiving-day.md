@@ -25,4 +25,4 @@ After that we then caught a taxi down to Crissy Beach to see the famous Golden G
 Tomorrow morning we are getting picked up by an Uber driver for our full day tour of San Francisco, the first half of the day taken up by a trip to, and tour of, Alcatraz Island. Will share that one with you tomorrow …
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/weird-american-thing-1/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/the-rock-and-the-bay/)
+← [← Previous](/travel/knights-around-the-world-2017-18/weird-american-thing-1/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/the-rock-and-the-bay/)

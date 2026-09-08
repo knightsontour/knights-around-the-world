@@ -40,4 +40,4 @@ In summary, a very good choice from Nicole and an adventurous sausage roll outin
 Until the next one …
 
 ---
-← [← Previous](/travel/big-lap-2024/katelyn-arrives/) · Contents · [Next →](/travel/big-lap-2024/crocodiles-crocodiles-everywhere/)
+← [← Previous](/travel/big-lap-2024/katelyn-arrives/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/crocodiles-crocodiles-everywhere/)

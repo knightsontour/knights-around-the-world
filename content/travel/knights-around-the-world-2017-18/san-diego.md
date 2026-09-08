@@ -55,4 +55,4 @@ I caught a Lyft (ride share) home and all was going well until we got to within 
 So, all in all, I really enjoyed my time in San Diego.
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/route-66-and-joshua-tree/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/city-of-angels-and-some-weird-people/)
+← [← Previous](/travel/knights-around-the-world-2017-18/route-66-and-joshua-tree/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/city-of-angels-and-some-weird-people/)

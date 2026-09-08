@@ -33,4 +33,4 @@ When we finally reached the mine pit, we had walked 9 km. That wasn’t in the p
 ![image_1742030795_1414673287.webp](/assets/image_1742030795_1414673287.webp)
 
 ---
-← [← Previous](/travel/big-lap-2024/mary-kathleen-part-1-the-discovery/) · Contents · [Next →](/travel/big-lap-2024/mary-kathleen-part-3-the-rescue/)
+← [← Previous](/travel/big-lap-2024/mary-kathleen-part-1-the-discovery/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/mary-kathleen-part-3-the-rescue/)

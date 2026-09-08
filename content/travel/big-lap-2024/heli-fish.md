@@ -47,4 +47,4 @@ The pilot and I were having a chat and heard Nicole crying out from up the river
 All in all, a great morning and a very happy Nicole (again).
 
 ---
-← [← Previous](/travel/big-lap-2024/knight-riders-on-tour-blog-v1-1-update/) · Contents · [Next →](/travel/big-lap-2024/katelyn-arrives/)
+← [← Previous](/travel/big-lap-2024/knight-riders-on-tour-blog-v1-1-update/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/katelyn-arrives/)

@@ -23,4 +23,4 @@ I can understand why you may have been having sleepless nights wondering how I�
 Onward and upward.
 
 ---
-← [← Previous](/travel/big-lap-2024/winton-royal-theatre/) · Contents · [Next →](/travel/big-lap-2024/mary-kathleen-part-1-the-discovery/)
+← [← Previous](/travel/big-lap-2024/winton-royal-theatre/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/mary-kathleen-part-1-the-discovery/)

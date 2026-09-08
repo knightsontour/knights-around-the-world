@@ -111,4 +111,4 @@ After three nights our toilet cassette was getting full (nighttime use only), wh
 So long Lucky Bay, we will definitely be back one day!
 
 ---
-← [← Previous](/travel/big-lap-2024/esperance-beaches-a-bakery-and-a-brewery/) · Contents · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-south-coast-sausage-rolls/)
+← [← Previous](/travel/big-lap-2024/esperance-beaches-a-bakery-and-a-brewery/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-south-coast-sausage-rolls/)

@@ -125,4 +125,4 @@ Overall, Exmouth was a wonderful (if not crowded) place to visit which we would 
 ![image_1742030807_654649453.webp](/assets/image_1742030807_654649453.webp)
 
 ---
-← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-pilbara-quadruple-header/) · Contents · [Next →](/travel/big-lap-2024/monkey-mia/)
+← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-pilbara-quadruple-header/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/monkey-mia/)

@@ -101,4 +101,4 @@ Our final (and quick, because our car parking was running out) stop was to Littl
 So long for now Perth — we’ll be back again soon!
 
 ---
-← [← Previous](/travel/big-lap-2024/perth-part-2-rottnest-island/) · Contents · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-exciting-times-south-of-perth/)
+← [← Previous](/travel/big-lap-2024/perth-part-2-rottnest-island/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-exciting-times-south-of-perth/)

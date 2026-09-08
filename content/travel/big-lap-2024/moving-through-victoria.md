@@ -20,4 +20,4 @@ And while Brisbane suffers through relentless storms, rain and flooding, the wea
 We’re looking forward to Christmas in Melbourne, and not sure what weather Santa will bring for us. Until then …
 
 ---
-← [← Previous](/travel/big-lap-2024/caravan-park-pet-peeves/) · Contents · [Next →](/travel/big-lap-2024/turning-for-home-2/)
+← [← Previous](/travel/big-lap-2024/caravan-park-pet-peeves/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/turning-for-home-2/)

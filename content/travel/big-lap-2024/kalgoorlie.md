@@ -86,4 +86,4 @@ Then we had a visit to three of the rooms, the last of which was a speciality ro
 And that was the end of our short but interesting visit to Kalgoorlie.
 
 ---
-← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-south-coast-sausage-rolls/) · Contents · [Next →](/travel/big-lap-2024/perth-part-4-katelyns-visit/)
+← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-south-coast-sausage-rolls/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/perth-part-4-katelyns-visit/)

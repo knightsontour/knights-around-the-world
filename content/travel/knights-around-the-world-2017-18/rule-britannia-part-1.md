@@ -111,4 +111,4 @@ Anthony, Alysia, Katelyn and I drove to the outskirts of Birmingham (known as th
 Then on the first day of 2018 it was time to say goodbye to Anthony, Sara, Jane, Jasmine and Alysia and thank them for a wonderful time and their wonderful hospitality. Thank you again!
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/deutschland-deutschland/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/rule-britannia-part-2/)
+← [← Previous](/travel/knights-around-the-world-2017-18/deutschland-deutschland/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/rule-britannia-part-2/)

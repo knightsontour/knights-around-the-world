@@ -73,4 +73,4 @@ We definitely didn’t waste the opportunity and enjoyed a few drinks and music 
 ![image_1742030817_928868836.webp](/assets/image_1742030817_928868836.webp)
 
 ---
-← [← Previous](/travel/big-lap-2024/on-to-geraldton/) · Contents · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-double-header-day/)
+← [← Previous](/travel/big-lap-2024/on-to-geraldton/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-double-header-day/)

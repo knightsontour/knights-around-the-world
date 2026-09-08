@@ -49,4 +49,4 @@ A new low score, and mental scars to boot. And no, I didn’t end up getting foo
 *\*Note that where scores are tied, the sausage roll tasted first is placed highest in the list.*
 
 ---
-← [← Previous](/travel/big-lap-2024/horizontal-falls/) · Contents · [Next →](/travel/big-lap-2024/big-rigs/)
+← [← Previous](/travel/big-lap-2024/horizontal-falls/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/big-rigs/)

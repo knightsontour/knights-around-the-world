@@ -23,4 +23,4 @@ For those logicians amongst us, you will have deduced that we have indeed lost w
 May the downward trend continue.
 
 ---
-← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-update/) · Contents · [Next →](/travel/big-lap-2024/becoming-a-nomad/)
+← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-update/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/becoming-a-nomad/)

@@ -104,4 +104,4 @@ We then arrived at the Pentecost River crossing, where we saw a few 4WDs towing 
 Anyway, Nicole and I promptly validated our earlier decision to not “do the Gibb” this time, but rather drive a bit of it from the Derby end when we get there. Maybe next time.
 
 ---
-← [← Previous](/travel/big-lap-2024/this-is-big-sausage-roll-scorecard-triple-header/) · Contents · [Next →](/travel/big-lap-2024/flight-over-the-bungle-bungles/)
+← [← Previous](/travel/big-lap-2024/this-is-big-sausage-roll-scorecard-triple-header/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/flight-over-the-bungle-bungles/)

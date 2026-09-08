@@ -74,4 +74,4 @@ A unanimous choice from both of us. You all have to add it to your Bucket List i
 And that’s a wrap!
 
 ---
-← [← Previous](/travel/big-lap-2024/look-out-look-out-theres-danger-about/) · Contents · [Next →](/travel/big-lap-2024/home-brisbane-re-entry/)
+← [← Previous](/travel/big-lap-2024/look-out-look-out-theres-danger-about/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/home-brisbane-re-entry/)

@@ -54,4 +54,4 @@ So, there we have it, a sausage roll that has finally surpassed the very first s
 *\*Note that where scores are tied, the sausage roll tasted first is placed highest in the list.*
 
 ---
-← [← Previous](/travel/big-lap-2024/flight-over-the-bungle-bungles/) · Contents · [Next →](/travel/big-lap-2024/banana-well-getaway-cape-leveque/)
+← [← Previous](/travel/big-lap-2024/flight-over-the-bungle-bungles/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/banana-well-getaway-cape-leveque/)

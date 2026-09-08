@@ -21,4 +21,4 @@ And then there's the view …
 ![img_0161.jpg](/assets/img_0161.jpg)
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/land-of-the-long-grey-cloud/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/weird-american-thing-1/)
+← [← Previous](/travel/knights-around-the-world-2017-18/land-of-the-long-grey-cloud/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/weird-american-thing-1/)

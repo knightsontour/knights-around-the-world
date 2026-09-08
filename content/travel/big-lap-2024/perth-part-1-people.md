@@ -119,4 +119,4 @@ Finally, on Saturday morning we met Nicole’s old work colleague, Darren, and h
 After breakfast with Darren and Lansy we did a bit of shopping in Perth CBD for the last time until we return in late September for Katelyn visiting, before heading home. Thank you Darren and Lansy!
 
 ---
-← [← Previous](/travel/big-lap-2024/shooting-the-pinnacles/) · Contents · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-been-busy/)
+← [← Previous](/travel/big-lap-2024/shooting-the-pinnacles/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-been-busy/)

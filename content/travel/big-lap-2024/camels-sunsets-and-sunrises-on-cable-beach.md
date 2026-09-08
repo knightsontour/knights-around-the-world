@@ -39,4 +39,4 @@ And, just to make sure of things, we walked back the next morning for another wa
 ![image_1742030802_212781469.webp](/assets/image_1742030802_212781469.webp)
 
 ---
-← [← Previous](/travel/big-lap-2024/fish-on/) · Contents · [Next →](/travel/big-lap-2024/horizontal-falls/)
+← [← Previous](/travel/big-lap-2024/fish-on/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/horizontal-falls/)

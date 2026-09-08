@@ -187,4 +187,4 @@ In terms of the sausage roll itself:
 *\*Note that where scores are tied, the sausage roll tasted first is placed highest in the list.*
 
 ---
-← [← Previous](/travel/big-lap-2024/stuck-on-the-wildflower-way/) · Contents · [Next →](/travel/big-lap-2024/shooting-the-pinnacles/)
+← [← Previous](/travel/big-lap-2024/stuck-on-the-wildflower-way/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/shooting-the-pinnacles/)

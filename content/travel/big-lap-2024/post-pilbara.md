@@ -103,4 +103,4 @@ And here’s some of my favourite photos of the Pilbara landscape. Enjoy.
 As Jean Paul Richter (apparently) said, “*Man’s feelings are always purest and most glowing in the hour of meeting and of farewell.*” I think that’s exactly why I’m writing this post.
 
 ---
-← [← Previous](/travel/big-lap-2024/kalbarri-part-2-relaxing-with-lovely-people/) · Contents · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-getting-closer-to-perth/)
+← [← Previous](/travel/big-lap-2024/kalbarri-part-2-relaxing-with-lovely-people/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-getting-closer-to-perth/)

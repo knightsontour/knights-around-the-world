@@ -23,4 +23,4 @@ We also saw a local fishing off the rocks. Standing on a sharp ended rock, weari
 And then we saw some people on the other side of the river splashing in the water. One kid splashing around would have been about two years old. What could possibly go wrong?
 
 ---
-← [← Previous](/travel/big-lap-2024/sunrise-stutter/) · Contents · [Next →](/travel/big-lap-2024/re-entering-civilisation/)
+← [← Previous](/travel/big-lap-2024/sunrise-stutter/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/re-entering-civilisation/)

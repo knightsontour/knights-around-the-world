@@ -47,4 +47,4 @@ The drive to Ceduna, the recognised Eastern end of the Nullarbor, from Esperance
 Wish us luck, and we’ll see you on the other side!
 
 ---
-← [← Previous](/travel/big-lap-2024/busselton/) · Contents · [Next →](/travel/big-lap-2024/the-nullarbor-part-1/)
+← [← Previous](/travel/big-lap-2024/busselton/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/the-nullarbor-part-1/)

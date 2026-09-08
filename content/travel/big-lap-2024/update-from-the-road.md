@@ -43,4 +43,4 @@ Anyway, we’re now on Day 257 of 283 so our Big Lap trip will be over before we
 Until next time …
 
 ---
-← [← Previous](/travel/big-lap-2024/calm-before-the-final-leg/) · Contents · [Next →](/travel/big-lap-2024/caravan-park-pet-peeves/)
+← [← Previous](/travel/big-lap-2024/calm-before-the-final-leg/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/caravan-park-pet-peeves/)

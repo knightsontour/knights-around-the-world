@@ -53,4 +53,4 @@ Perhaps we could all take this principle on more in our lives. Such wisdom in un
 ![image_1742030804_554647366.webp](/assets/image_1742030804_554647366.webp)
 
 ---
-← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-broome/) · Contents · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-pilbara-quadruple-header/)
+← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-broome/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-pilbara-quadruple-header/)

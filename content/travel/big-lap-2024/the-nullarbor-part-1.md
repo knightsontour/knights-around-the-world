@@ -69,4 +69,4 @@ So we set up, started a fire, and enjoyed the serenity.
 As we saw the sun dropping to the horizon, we cooked our dinner on the BBQ (in case the killer mozzies arrived early) and headed inside for a pretty early night after a long but good day. And so ended Day 1 on the Nullarbor.
 
 ---
-← [← Previous](/travel/big-lap-2024/turning-for-home/) · Contents · [Next →](/travel/big-lap-2024/the-nullarbor-part-2/)
+← [← Previous](/travel/big-lap-2024/turning-for-home/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/the-nullarbor-part-2/)

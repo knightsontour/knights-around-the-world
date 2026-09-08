@@ -20,4 +20,4 @@ We are about to rack up 30,000km driving this trip, and have three more border c
 Until next time …
 
 ---
-← [← Previous](/travel/big-lap-2024/moving-through-victoria/) · Contents · [Next →](/travel/big-lap-2024/getting-closer/)
+← [← Previous](/travel/big-lap-2024/moving-through-victoria/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/getting-closer/)

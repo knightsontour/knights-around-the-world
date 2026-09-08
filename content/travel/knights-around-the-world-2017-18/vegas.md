@@ -55,4 +55,4 @@ Then we went for a walk, had some dinner (gourmet hot dogs) and finished up at t
 So, all in all, we had a great time in Vegas — a place like no other. Next stop, more national parks …
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/las-vegas-teaser-elvis-lives/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/zion-national-park/)
+← [← Previous](/travel/knights-around-the-world-2017-18/las-vegas-teaser-elvis-lives/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/zion-national-park/)

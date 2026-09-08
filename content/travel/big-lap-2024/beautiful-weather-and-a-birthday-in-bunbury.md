@@ -76,4 +76,4 @@ So, I got to see Bunbury at its best on my birthday. It was most definitely a da
 Next stop, Busselton.
 
 ---
-← [← Previous](/travel/big-lap-2024/perth-part-4-katelyns-visit/) · Contents · [Next →](/travel/big-lap-2024/busselton/)
+← [← Previous](/travel/big-lap-2024/perth-part-4-katelyns-visit/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/busselton/)

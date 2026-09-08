@@ -57,4 +57,4 @@ We visited the HMAS Sydney II Memorial, commemorating the worst naval disaster i
 It was just the one night in Geraldton, which was enough prior to continuing our run south towards Perth.
 
 ---
-← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-getting-closer-to-perth/) · Contents · [Next →](/travel/big-lap-2024/stuck-on-the-wildflower-way/)
+← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-getting-closer-to-perth/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/stuck-on-the-wildflower-way/)

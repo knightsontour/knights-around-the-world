@@ -27,4 +27,4 @@ When I spoke to Dad from Longreach yesterday and said we were heading to Winton 
 I’ll dedicate this post to Mum who passed away last year. Unfortunately, this is my first trip to Winton I won’t be able to share with Mum. I miss you.
 
 ---
-← [← Previous](/travel/big-lap-2024/insects/) · Contents · [Next →](/travel/big-lap-2024/winton-royal-theatre/)
+← [← Previous](/travel/big-lap-2024/insects/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/winton-royal-theatre/)

@@ -16,4 +16,4 @@ Having watched the first two rebooted *Planet of the Apes* movies on the flight 
 Food for deep and serious thought I'm sure you would agree …
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/the-rock-and-the-bay/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/lazy-day/)
+← [← Previous](/travel/knights-around-the-world-2017-18/the-rock-and-the-bay/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/lazy-day/)

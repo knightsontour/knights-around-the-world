@@ -32,4 +32,4 @@ Please have a try and let me know what you think via a comment on this post.
 I hope that all makes sense, but just let me know if it doesn’t. Enjoy!
 
 ---
-← [← Previous](/travel/big-lap-2024/check-in/) · Contents · [Next →](/travel/big-lap-2024/vicarious-dog-owners/)
+← [← Previous](/travel/big-lap-2024/check-in/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/vicarious-dog-owners/)

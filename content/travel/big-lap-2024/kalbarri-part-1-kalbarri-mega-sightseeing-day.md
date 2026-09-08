@@ -99,4 +99,4 @@ Island Rock
 So, while a very good day, it was also a very busy one. We try to make the most of our ‘out in the motorhome days’ to earn our ‘rest days’, and I think we definitely succeeded on this day.
 
 ---
-← [← Previous](/travel/big-lap-2024/monkey-mia/) · Contents · [Next →](/travel/big-lap-2024/kalbarri-part-2-relaxing-with-lovely-people/)
+← [← Previous](/travel/big-lap-2024/monkey-mia/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/kalbarri-part-2-relaxing-with-lovely-people/)

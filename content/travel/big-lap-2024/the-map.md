@@ -25,4 +25,4 @@ So make sure you are regularly looking at this map view, as this is the area we�
 Enjoy!
 
 ---
-← [← Previous](/travel/big-lap-2024/rest-day-at-the-lake/) · Contents · [Next →](/travel/big-lap-2024/pacing-ourselves/)
+← [← Previous](/travel/big-lap-2024/rest-day-at-the-lake/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/pacing-ourselves/)

@@ -43,4 +43,4 @@ Unfortunately we visited in the middle of the day and so the light was very flat
 ![pc060286.jpg](/assets/pc060286.jpg)
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/the-grand-canyon/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/san-diego/)
+← [← Previous](/travel/knights-around-the-world-2017-18/the-grand-canyon/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/san-diego/)

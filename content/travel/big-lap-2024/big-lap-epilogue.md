@@ -34,4 +34,4 @@ I know the trip has changed me, and most definitely for the better, but I just c
 Anyway, I’m rambling now and have said enough. I hope you’ve enjoyed reading this blog as much as I have writing and sharing it. And Nicole and I hope we’ve inspired you to take an adventure of your own sometime soon; it’s definitely worth it.
 
 ---
-← [← Previous](/travel/big-lap-2024/big-lap-by-the-numbers/) · Back to contents
+← [← Previous](/travel/big-lap-2024/big-lap-by-the-numbers/) · [Back to contents](/travel/big-lap-2024/)

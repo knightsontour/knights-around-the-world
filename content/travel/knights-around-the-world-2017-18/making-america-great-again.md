@@ -57,4 +57,4 @@ Visiting Washington also provided an opportunity to reflect on Donald Trump. I h
 ![img_3489-1.jpg](/assets/img_3489-1.jpg)
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/minneapolis-mitchells/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/the-big-apple-part-1/)
+← [← Previous](/travel/knights-around-the-world-2017-18/minneapolis-mitchells/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/the-big-apple-part-1/)

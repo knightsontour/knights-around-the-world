@@ -90,4 +90,4 @@ Eating dinner, we still weren’t sure what would be happening the next day, how
 Let’s hope Day 3 goes to plan …
 
 ---
-← [← Previous](/travel/big-lap-2024/the-nullarbor-part-1/) · Contents · [Next →](/travel/big-lap-2024/the-nullarbor-part-3-the-finale/)
+← [← Previous](/travel/big-lap-2024/the-nullarbor-part-1/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/the-nullarbor-part-3-the-finale/)

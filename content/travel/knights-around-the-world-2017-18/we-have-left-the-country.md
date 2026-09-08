@@ -14,4 +14,4 @@ Quick update — we are now air side at Brisbane International Airport. On the v
 About to board for our short haul flight to Auckland. I hope that long white cloud doesn't stop us landing. Will post again soon …
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/leaving-rocky/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/here-we-go/)
+← [← Previous](/travel/knights-around-the-world-2017-18/leaving-rocky/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/here-we-go/)

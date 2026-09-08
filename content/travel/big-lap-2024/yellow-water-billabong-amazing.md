@@ -45,4 +45,4 @@ We also had beautiful clouds and a gorgeous sunset. I’ll let the photos I’ve
 ![image_1742030797_179461604.webp](/assets/image_1742030797_179461604.webp)
 
 ---
-← [← Previous](/travel/big-lap-2024/becoming-a-nomad/) · Contents · [Next →](/travel/big-lap-2024/nicoles-birthday/)
+← [← Previous](/travel/big-lap-2024/becoming-a-nomad/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/nicoles-birthday/)

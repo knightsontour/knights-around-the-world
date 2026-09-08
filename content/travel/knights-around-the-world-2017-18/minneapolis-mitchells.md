@@ -61,4 +61,4 @@ After a nice evening catching up some more we were up early the next morning to 
 So all in all we had a really nice time with the Mitchells and really enjoyed their company. Thanks again for having us Sharon, Christie, Jonah, Theo and Joey! Next stop, Washington DC …
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/weird-american-thing-4/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/making-america-great-again/)
+← [← Previous](/travel/knights-around-the-world-2017-18/weird-american-thing-4/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/making-america-great-again/)

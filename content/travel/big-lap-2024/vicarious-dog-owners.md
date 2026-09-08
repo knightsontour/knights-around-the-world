@@ -53,4 +53,4 @@ And this 4-month-old fellow, *Casey*, who we met at Port Lincoln Tourist Park wo
 Daisy, forgive us for seeing other dogs behind your back. We miss you and we’ll be home soon.
 
 ---
-← [← Previous](/travel/big-lap-2024/new-website-look-travelmap/) · Contents · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-three-middlings-and-an-exceptional/)
+← [← Previous](/travel/big-lap-2024/new-website-look-travelmap/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-three-middlings-and-an-exceptional/)

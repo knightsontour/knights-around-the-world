@@ -99,4 +99,4 @@ Then, the weather turned on us again as we were heading back to Hillarys. It was
 That’s our Rottnest Island experience. So, when *you* visit Perth — as they say — you gotta do it!
 
 ---
-← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-been-busy/) · Contents · [Next →](/travel/big-lap-2024/perth-part-3-the-rest/)
+← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-been-busy/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/perth-part-3-the-rest/)

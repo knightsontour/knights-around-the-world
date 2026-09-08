@@ -41,4 +41,4 @@ During the (sometimes long) bus trips we're all rotating around the seats and ge
 I'm enjoying catching up with everyone and have been in landscape photography overdrive with all the fantastic locations we've been visiting. When we only have a relatively short amount of time in each location — each of which I could easily spend a month photographing — the pressure is definitely on. It almost feels like 'speed photography' sometimes, however given I may never get the chance to come back again I need to just get in with it … *and loving it* as Maxwell Smart would say.
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/zion-national-park/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/big-day/)
+← [← Previous](/travel/knights-around-the-world-2017-18/zion-national-park/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/big-day/)

@@ -19,4 +19,4 @@ In the meantime, I’ll load the images into the Photos section. My apologies, a
 ![image_1742030793_1175811934.webp](/assets/image_1742030793_1175811934.webp)
 
 ---
-← [← Previous](/travel/big-lap-2024/its-a-long-way-to-the-shop-if-you-want-a-sausage-roll/) · Contents · [Next →](/travel/big-lap-2024/rest-day-at-the-lake/)
+← [← Previous](/travel/big-lap-2024/its-a-long-way-to-the-shop-if-you-want-a-sausage-roll/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/rest-day-at-the-lake/)

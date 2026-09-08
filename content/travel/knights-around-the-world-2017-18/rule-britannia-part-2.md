@@ -111,4 +111,4 @@ The weather was generally kind to us — mostly dry and quite cold.
 So that was London — a great place to visit with so much to take in. Next stop, Singapore! But that's another story …
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/rule-britannia-part-1/) · Back to contents
+← [← Previous](/travel/knights-around-the-world-2017-18/rule-britannia-part-1/) · [Back to contents](/travel/knights-around-the-world-2017-18/)

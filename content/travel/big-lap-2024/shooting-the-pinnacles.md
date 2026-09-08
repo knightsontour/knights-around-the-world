@@ -81,4 +81,4 @@ All in all, it was a fantastic way to see the Pinnacles, with the bonus of havin
 Next, it’s on to Perth …
 
 ---
-← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-double-header-day/) · Contents · [Next →](/travel/big-lap-2024/perth-part-1-people/)
+← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-double-header-day/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/perth-part-1-people/)

@@ -137,4 +137,4 @@ After arriving at the Ceduna Foreshore Caravan Park and setting up, we were both
 A wonderful way to cap off our Nullarbor crossing and to kick off our SA leg.
 
 ---
-← [← Previous](/travel/big-lap-2024/the-nullarbor-part-2/) · Contents · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-catching-up/)
+← [← Previous](/travel/big-lap-2024/the-nullarbor-part-2/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-catching-up/)

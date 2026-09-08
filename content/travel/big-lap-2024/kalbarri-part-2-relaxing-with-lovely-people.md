@@ -61,4 +61,4 @@ Our new friends at Finlay’s.
 We’ve been very lucky to meet so many lovely people on our trip so far, and Shirley, Greg, Moira and Ray are at the top of that list. Thanks so much for your hospitality, we’ll see you again in Perth.
 
 ---
-← [← Previous](/travel/big-lap-2024/kalbarri-part-1-kalbarri-mega-sightseeing-day/) · Contents · [Next →](/travel/big-lap-2024/post-pilbara/)
+← [← Previous](/travel/big-lap-2024/kalbarri-part-1-kalbarri-mega-sightseeing-day/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/post-pilbara/)

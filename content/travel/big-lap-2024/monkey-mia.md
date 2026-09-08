@@ -59,4 +59,4 @@ On the way back to Denham, we visited the Thong Shack. It was a shack that got n
 ![image_1742030807_1262552480.webp](/assets/image_1742030807_1262552480.webp)
 
 ---
-← [← Previous](/travel/big-lap-2024/exmouth/) · Contents · [Next →](/travel/big-lap-2024/kalbarri-part-1-kalbarri-mega-sightseeing-day/)
+← [← Previous](/travel/big-lap-2024/exmouth/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/kalbarri-part-1-kalbarri-mega-sightseeing-day/)

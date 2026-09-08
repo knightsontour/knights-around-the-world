@@ -160,4 +160,4 @@ Nicole ordered the *Roast Pork* (with veges), while I ordered the *Slow-roasted 
 So, we’ve both thoroughly enjoyed our ‘wining and dining’ experiences in the Clare and Barossa Valleys, plus the Adelaide Hills, however I’m not sure how things will go with *Friday Weigh-in* tomorrow though …
 
 ---
-← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-four-more/) · Contents · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-shut-down/)
+← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-four-more/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-shut-down/)

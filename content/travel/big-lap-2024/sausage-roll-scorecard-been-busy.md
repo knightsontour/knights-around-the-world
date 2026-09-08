@@ -235,4 +235,4 @@ While my conscience was now clear, the sausage roll was only just average. Sad f
 </table>
 
 ---
-← [← Previous](/travel/big-lap-2024/perth-part-1-people/) · Contents · [Next →](/travel/big-lap-2024/perth-part-2-rottnest-island/)
+← [← Previous](/travel/big-lap-2024/perth-part-1-people/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/perth-part-2-rottnest-island/)

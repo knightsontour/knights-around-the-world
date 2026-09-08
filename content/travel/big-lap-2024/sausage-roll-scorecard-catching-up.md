@@ -290,4 +290,4 @@ And, for the record, as of yesterday’s *Friday Weigh-in* I’m somehow still u
 </table>
 
 ---
-← [← Previous](/travel/big-lap-2024/the-nullarbor-part-3-the-finale/) · Contents · [Next →](/travel/big-lap-2024/check-in/)
+← [← Previous](/travel/big-lap-2024/the-nullarbor-part-3-the-finale/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/check-in/)

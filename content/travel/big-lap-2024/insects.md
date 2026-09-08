@@ -31,4 +31,4 @@ This included a range of ‘defensive measures’ which haven’t yet been fully
 ![image_1742030794_1244534017.webp](/assets/image_1742030794_1244534017.webp)
 
 ---
-← [← Previous](/travel/big-lap-2024/remoteness/) · Contents · [Next →](/travel/big-lap-2024/special-winton-connection/)
+← [← Previous](/travel/big-lap-2024/remoteness/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/special-winton-connection/)

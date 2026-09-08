@@ -25,4 +25,4 @@ So, we had a chat to the publican who thought something should be done. He calle
 While we expected remoteness, this was a reminder that you definitely can’t take anything for granted out here. Except flies!!
 
 ---
-← [← Previous](/travel/big-lap-2024/pacing-ourselves/) · Contents · [Next →](/travel/big-lap-2024/insects/)
+← [← Previous](/travel/big-lap-2024/pacing-ourselves/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/insects/)

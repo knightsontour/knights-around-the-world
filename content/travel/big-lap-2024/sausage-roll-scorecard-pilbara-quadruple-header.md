@@ -130,4 +130,4 @@ So, as you can see from the highlighted entries in the updated scorecard below, 
 *\*Note that where scores are tied, the sausage roll tasted first is placed highest in the list.*
 
 ---
-← [← Previous](/travel/big-lap-2024/big-rigs/) · Contents · [Next →](/travel/big-lap-2024/exmouth/)
+← [← Previous](/travel/big-lap-2024/big-rigs/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/exmouth/)

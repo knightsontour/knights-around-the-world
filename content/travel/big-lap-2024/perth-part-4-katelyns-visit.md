@@ -73,4 +73,4 @@ Nicole and Katelyn had some alone time at Karrinyup Shopping Centre one day, inv
 After some relaxing days at the unit, it was time for Katelyn to head home. We said goodbye to Katelyn at the airport, knowing we won’t see her again until after Christmas. Thanks for visiting Katelyn and we’ll miss you!
 
 ---
-← [← Previous](/travel/big-lap-2024/kalgoorlie/) · Contents · [Next →](/travel/big-lap-2024/beautiful-weather-and-a-birthday-in-bunbury/)
+← [← Previous](/travel/big-lap-2024/kalgoorlie/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/beautiful-weather-and-a-birthday-in-bunbury/)

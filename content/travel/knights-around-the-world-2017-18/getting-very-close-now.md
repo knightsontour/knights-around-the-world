@@ -20,4 +20,4 @@ We have housesitters arriving around lunchtime on Monday, and then fly to Brisba
 So stay tuned, as there's much more to come over the next 8 weeks … 🛫🗽🏰🚁🗺
 
 ---
-← Back to contents · [Next →](/travel/knights-around-the-world-2017-18/well-its-been-a-busy-few-days/)
+← [Back to contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/well-its-been-a-busy-few-days/)

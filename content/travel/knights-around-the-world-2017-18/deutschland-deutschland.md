@@ -95,4 +95,4 @@ Towards the end I also started to get more confident in speaking basic German to
 *Auf Wiedersehen*!
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/weird-german-thing-1/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/rule-britannia-part-1/)
+← [← Previous](/travel/knights-around-the-world-2017-18/weird-german-thing-1/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/rule-britannia-part-1/)

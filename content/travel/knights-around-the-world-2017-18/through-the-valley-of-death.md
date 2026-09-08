@@ -25,4 +25,4 @@ I also spotted this car in the car park when we stopped for supplies just outsid
 ![img_3241.jpg](/assets/img_3241.jpg)
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/on-the-road-again/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/las-vegas-teaser-elvis-lives/)
+← [← Previous](/travel/knights-around-the-world-2017-18/on-the-road-again/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/las-vegas-teaser-elvis-lives/)

@@ -14,4 +14,4 @@ Well, it's finally happening. After more spreadsheets and Claude AI work than an
 Just a test entry for now — stay tuned ...
 
 ---
-← Back to contents · Back to contents
+← [Back to contents](/travel/europe-2027/)

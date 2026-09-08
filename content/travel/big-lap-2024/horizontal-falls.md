@@ -105,4 +105,4 @@ Finally, we visited the Cygnet Bay Pearl Farm where we had a lovely Barramundi l
 Then it was a very, very long two-hour bus trip back to our caravan park. A long, but extremely interesting and enjoyable day.
 
 ---
-← [← Previous](/travel/big-lap-2024/camels-sunsets-and-sunrises-on-cable-beach/) · Contents · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-broome/)
+← [← Previous](/travel/big-lap-2024/camels-sunsets-and-sunrises-on-cable-beach/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-broome/)

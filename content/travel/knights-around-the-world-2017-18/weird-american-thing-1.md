@@ -14,4 +14,4 @@ We are staying in the Hilton Union Square in San Francisco. A very nice hotel �
 At least they don't let cats in …
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/safely-in-san-fran/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/happy-thanksgiving-day/)
+← [← Previous](/travel/knights-around-the-world-2017-18/safely-in-san-fran/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/happy-thanksgiving-day/)

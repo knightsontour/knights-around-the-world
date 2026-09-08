@@ -21,4 +21,4 @@ We put together a plan for the week, which kept us pretty busy. That’s partly 
 Welcome Katelyn!
 
 ---
-← [← Previous](/travel/big-lap-2024/heli-fish/) · Contents · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-darwin-update/)
+← [← Previous](/travel/big-lap-2024/heli-fish/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-darwin-update/)

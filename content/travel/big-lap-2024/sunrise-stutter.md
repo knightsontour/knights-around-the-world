@@ -39,4 +39,4 @@ In we drove and up to the lookout we walked. It was a very nice view indeed, but
 ![image_1742030797_1634533426.webp](/assets/image_1742030797_1634533426.webp)
 
 ---
-← [← Previous](/travel/big-lap-2024/nicoles-birthday/) · Contents · [Next →](/travel/big-lap-2024/crocodile-less-at-cahills-crossing/)
+← [← Previous](/travel/big-lap-2024/nicoles-birthday/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/crocodile-less-at-cahills-crossing/)

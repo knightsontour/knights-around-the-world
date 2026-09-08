@@ -29,4 +29,4 @@ Anyway, we’ll be heading off the Eyre Peninsula soon and up to the Flinders Ra
 ![image_1742030848_472755693.webp](/assets/image_1742030848_472755693.webp)
 
 ---
-← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-catching-up/) · Contents · [Next →](/travel/big-lap-2024/new-website-look-travelmap/)
+← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-catching-up/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/new-website-look-travelmap/)

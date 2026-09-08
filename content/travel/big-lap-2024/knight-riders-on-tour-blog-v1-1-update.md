@@ -16,4 +16,4 @@ Can you also please let me know if you are still having issues with seeing photo
 Let me know if you have any questions. Thanks!
 
 ---
-← [← Previous](/travel/big-lap-2024/re-entering-civilisation/) · Contents · [Next →](/travel/big-lap-2024/heli-fish/)
+← [← Previous](/travel/big-lap-2024/re-entering-civilisation/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/heli-fish/)

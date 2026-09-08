@@ -25,4 +25,4 @@ The best laid plans of mice and men …
 ![image_1742030826_1468195695.webp](/assets/image_1742030826_1468195695.webp)
 
 ---
-← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-exciting-times-south-of-perth/) · Contents · [Next →](/travel/big-lap-2024/beautiful-albany/)
+← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-exciting-times-south-of-perth/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/beautiful-albany/)

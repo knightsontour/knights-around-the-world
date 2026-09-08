@@ -29,4 +29,4 @@ At the halfway point we had a quick chat with a fella who had moved in beside us
 Anyway, in summary, we’re very glad we did it.
 
 ---
-← [← Previous](/travel/big-lap-2024/resting-up-and-waiting-for-croc-clearance/) · Contents · [Next →](/travel/big-lap-2024/pleasure-and-pain-in-the-top-end/)
+← [← Previous](/travel/big-lap-2024/resting-up-and-waiting-for-croc-clearance/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/pleasure-and-pain-in-the-top-end/)

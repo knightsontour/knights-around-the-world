@@ -20,4 +20,4 @@ I then returned to the original bank of basins and realised that I had been look
 Lucky I'm not the last Jedi!
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/city-of-angels-and-some-weird-people/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/minneapolis-mitchells/)
+← [← Previous](/travel/knights-around-the-world-2017-18/city-of-angels-and-some-weird-people/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/minneapolis-mitchells/)

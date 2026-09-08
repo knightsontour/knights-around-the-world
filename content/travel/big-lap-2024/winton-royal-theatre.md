@@ -33,4 +33,4 @@ We started with God Save The Queen (the national anthem at that time), then were
 A really, really great night and so glad we went.
 
 ---
-← [← Previous](/travel/big-lap-2024/special-winton-connection/) · Contents · [Next →](/travel/big-lap-2024/sausage-roll-scorecard/)
+← [← Previous](/travel/big-lap-2024/special-winton-connection/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/sausage-roll-scorecard/)

@@ -171,4 +171,4 @@ Nicole has captured the vast majority of the images below, and has gratefully al
 ![image_1742030879_1753582949.webp](/assets/image_1742030879_1753582949.webp)
 
 ---
-← [← Previous](/travel/big-lap-2024/getting-closer/) · Contents · [Next →](/travel/big-lap-2024/big-lap-academy-awards/)
+← [← Previous](/travel/big-lap-2024/getting-closer/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/big-lap-academy-awards/)

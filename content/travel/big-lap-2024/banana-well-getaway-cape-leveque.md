@@ -39,4 +39,4 @@ So, while it was a nice stay, it did have a little of a Fawlty Towers feel about
 ![image_1742030801_1882483563.webp](/assets/image_1742030801_1882483563.webp)
 
 ---
-← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-we-have-a-new-leader/) · Contents · [Next →](/travel/big-lap-2024/go-ne-west/)
+← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-we-have-a-new-leader/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/go-ne-west/)

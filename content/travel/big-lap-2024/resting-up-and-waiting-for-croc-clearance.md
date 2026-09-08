@@ -37,4 +37,4 @@ We still haven’t been in. But we stand ready with our noodles when we get the 
 ![image_1742030796_1483135534.webp](/assets/image_1742030796_1483135534.webp)
 
 ---
-← [← Previous](/travel/big-lap-2024/burning-it-up-in-the-nt-bu-in-the-nt/) · Contents · [Next →](/travel/big-lap-2024/croc-clearance-received/)
+← [← Previous](/travel/big-lap-2024/burning-it-up-in-the-nt-bu-in-the-nt/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/croc-clearance-received/)

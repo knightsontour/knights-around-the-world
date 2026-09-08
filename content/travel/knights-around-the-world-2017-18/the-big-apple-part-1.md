@@ -75,4 +75,4 @@ Nicole and Katelyn headed off to see the Charlie and the Chocolate Factory music
 That might do it for now, so stay tuned for Part 2 …
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/making-america-great-again/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/the-big-apple-part-2/)
+← [← Previous](/travel/knights-around-the-world-2017-18/making-america-great-again/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/the-big-apple-part-2/)

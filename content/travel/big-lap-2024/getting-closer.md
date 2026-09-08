@@ -55,4 +55,4 @@ We’ve got two more legs of our trip left. The penultimate leg is from Mittagon
 This will be my last post for 2024. I hope you’ve had a great 2024, and have an even better 2025.
 
 ---
-← [← Previous](/travel/big-lap-2024/turning-for-home-2/) · Contents · [Next →](/travel/big-lap-2024/look-out-look-out-theres-danger-about/)
+← [← Previous](/travel/big-lap-2024/turning-for-home-2/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/look-out-look-out-theres-danger-about/)

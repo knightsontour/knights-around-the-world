@@ -43,4 +43,4 @@ After a refreshing dip I started taking photos left, right and centre — excite
 The track we were taking down finished at the Plunge Pool, and it was already 6:20pm or so. We realised we were going to have to walk past the “no go zone” after the 6:00pm curfew so, as we got to the bottom, we made some loud coughing and talking noises to make sure nobody thought we were a croc and tried to shoot us (I exaggerate a little here — call it poetic license). As it turns out, all we got from the rangers who were out on their little tinny was a, “Hey there!” We’re *definitely* in the Top End.
 
 ---
-← [← Previous](/travel/big-lap-2024/croc-clearance-received/) · Contents · [Next →](/travel/big-lap-2024/wrangling-wordpress/)
+← [← Previous](/travel/big-lap-2024/croc-clearance-received/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/wrangling-wordpress/)

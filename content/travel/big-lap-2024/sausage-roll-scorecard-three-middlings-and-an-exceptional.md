@@ -312,4 +312,4 @@ So, a massive surprise to find in such a tiny town. As the old saying goes, you 
 </table>
 
 ---
-← [← Previous](/travel/big-lap-2024/vicarious-dog-owners/) · Contents · [Next →](/travel/big-lap-2024/flinders-ranges/)
+← [← Previous](/travel/big-lap-2024/vicarious-dog-owners/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/flinders-ranges/)

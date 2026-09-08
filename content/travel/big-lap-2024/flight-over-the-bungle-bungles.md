@@ -79,4 +79,4 @@ Finally, before landing, we got a great view of some of the agriculture that the
 We really enjoyed our stay at Kununurra and will be sad to leave.
 
 ---
-← [← Previous](/travel/big-lap-2024/el-questro/) · Contents · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-we-have-a-new-leader/)
+← [← Previous](/travel/big-lap-2024/el-questro/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/sausage-roll-scorecard-we-have-a-new-leader/)

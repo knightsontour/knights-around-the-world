@@ -44,4 +44,4 @@ We’ve had decent lay-ups in Katherine, Darwin, Kununurra and (now) Broome, and
 We’re also starting to think we may be able to spend some more time in Victoria and (perhaps) Tasmania as well. There’s no pressure to decide now, so we’ll just see how we go.
 
 ---
-← [← Previous](/travel/big-lap-2024/banana-well-getaway-cape-leveque/) · Contents · [Next →](/travel/big-lap-2024/fish-on/)
+← [← Previous](/travel/big-lap-2024/banana-well-getaway-cape-leveque/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/fish-on/)

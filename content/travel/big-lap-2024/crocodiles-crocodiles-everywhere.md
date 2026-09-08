@@ -67,4 +67,4 @@ We’ve had our fill of crocodiles, and nearly fully sated in terms of gorges to
 ![image_1742030799_90567213.webp](/assets/image_1742030799_90567213.webp)
 
 ---
-← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-darwin-update/) · Contents · [Next →](/travel/big-lap-2024/this-is-big-sausage-roll-scorecard-triple-header/)
+← [← Previous](/travel/big-lap-2024/sausage-roll-scorecard-darwin-update/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/this-is-big-sausage-roll-scorecard-triple-header/)

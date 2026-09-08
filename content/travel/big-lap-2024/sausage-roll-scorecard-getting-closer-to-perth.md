@@ -210,4 +210,4 @@ So, after discovering the best sausage roll in Australia (so far), we sampled th
 *\*Note that where scores are tied, the sausage roll tasted first is placed highest in the list.*
 
 ---
-← [← Previous](/travel/big-lap-2024/post-pilbara/) · Contents · [Next →](/travel/big-lap-2024/on-to-geraldton/)
+← [← Previous](/travel/big-lap-2024/post-pilbara/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/on-to-geraldton/)

@@ -29,4 +29,4 @@ A particularly challenging variant is *Fridge Tetris*, especially after shopping
 We’re getting better at *Motorhome Tetris* but have yet to fully master the strategy components. Plenty of time to practise though.
 
 ---
-← [← Previous](/travel/big-lap-2024/mary-kathleen-part-3-the-rescue/) · Contents · [Next →](/travel/big-lap-2024/burning-it-up-in-the-nt-bu-in-the-nt/)
+← [← Previous](/travel/big-lap-2024/mary-kathleen-part-3-the-rescue/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/burning-it-up-in-the-nt-bu-in-the-nt/)

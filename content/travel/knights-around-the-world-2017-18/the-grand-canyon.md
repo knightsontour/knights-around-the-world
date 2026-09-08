@@ -61,4 +61,4 @@ We then took about 10 minutes to head back from our farthest point, from where B
 So, that was our experience with the Grand Canyon. In a word, *magnificent*!
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/big-day/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/route-66-and-joshua-tree/)
+← [← Previous](/travel/knights-around-the-world-2017-18/big-day/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/route-66-and-joshua-tree/)

@@ -73,4 +73,4 @@ Then it was back to the hotel, pack, and then catch a shuttle to the airport.
 So that was New York … what a place to finish our trip to the USA. Next stop … Germany!
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/the-big-apple-part-1/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/weird-german-thing-1/)
+← [← Previous](/travel/knights-around-the-world-2017-18/the-big-apple-part-1/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/weird-german-thing-1/)

@@ -17,4 +17,4 @@ Our lovely housesitters, Bruce and Di, arrived yesterday. Bruce did a fantastic 
 Our last meal at home for quite a while!
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/getting-very-close-now/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/leaving-rocky/)
+← [← Previous](/travel/knights-around-the-world-2017-18/getting-very-close-now/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/leaving-rocky/)

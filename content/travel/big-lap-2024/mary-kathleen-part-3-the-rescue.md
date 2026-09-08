@@ -31,4 +31,4 @@ As another example of this, the family we met when staying at The Lake outside Q
 God bless the bush.
 
 ---
-← [← Previous](/travel/big-lap-2024/mary-kathleen-part-2-the-trek/) · Contents · [Next →](/travel/big-lap-2024/motorhome-tetris/)
+← [← Previous](/travel/big-lap-2024/mary-kathleen-part-2-the-trek/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/motorhome-tetris/)

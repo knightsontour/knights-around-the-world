@@ -21,4 +21,4 @@ Doing some calculations last night I worked out that, allowing for decent stays 
 If we are able to keep that pace we should arrive in Darwin around mid June, in Broome in early August, and in Perth in late September. Obviously we’ll have a lot of flexibility, but that at least stops us moving along too quickly.
 
 ---
-← [← Previous](/travel/big-lap-2024/the-map/) · Contents · [Next →](/travel/big-lap-2024/remoteness/)
+← [← Previous](/travel/big-lap-2024/the-map/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/remoteness/)

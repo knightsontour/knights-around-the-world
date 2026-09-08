@@ -169,4 +169,4 @@ I managed to get some photos I was happy with, and then it was time to head back
 Next stop, Myalup Beach House.
 
 ---
-← [← Previous](/travel/big-lap-2024/beautiful-weather-and-a-birthday-in-bunbury/) · Contents · [Next →](/travel/big-lap-2024/turning-for-home/)
+← [← Previous](/travel/big-lap-2024/beautiful-weather-and-a-birthday-in-bunbury/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/turning-for-home/)

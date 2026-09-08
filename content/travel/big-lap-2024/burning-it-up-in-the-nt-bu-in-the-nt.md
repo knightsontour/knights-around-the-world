@@ -37,4 +37,4 @@ In terms of places to stay, once again limited choices. We had committed to tryi
 I will commit to more free camping as we move along (I promise). In the meantime we’ll enjoy resting up at the [Daly Waters Pub](https://dalywaterspub.com.au/).
 
 ---
-← [← Previous](/travel/big-lap-2024/motorhome-tetris/) · Contents · [Next →](/travel/big-lap-2024/resting-up-and-waiting-for-croc-clearance/)
+← [← Previous](/travel/big-lap-2024/motorhome-tetris/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/resting-up-and-waiting-for-croc-clearance/)

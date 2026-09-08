@@ -47,4 +47,4 @@ I’ll leave you with this quote from a very famous (and very smart) person …
 Very, very wise words indeed.
 
 ---
-← [← Previous](/travel/big-lap-2024/home-brisbane-re-entry/) · Contents · [Next →](/travel/big-lap-2024/big-lap-epilogue/)
+← [← Previous](/travel/big-lap-2024/home-brisbane-re-entry/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/big-lap-epilogue/)

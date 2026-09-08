@@ -236,4 +236,4 @@ And, for those who think about only wine when they think of Southwest WA, think 
 </table>
 
 ---
-← [← Previous](/travel/big-lap-2024/perth-part-3-the-rest/) · Contents · [Next →](/travel/big-lap-2024/sick-in-margaret-river/)
+← [← Previous](/travel/big-lap-2024/perth-part-3-the-rest/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/sick-in-margaret-river/)

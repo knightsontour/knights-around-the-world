@@ -87,4 +87,4 @@ So, there you have it, a Sausage Roll Scorecard Triple Header — spanning two s
 *\*Note that where scores are tied, the sausage roll tasted first is placed highest in the list.*
 
 ---
-← [← Previous](/travel/big-lap-2024/crocodiles-crocodiles-everywhere/) · Contents · [Next →](/travel/big-lap-2024/el-questro/)
+← [← Previous](/travel/big-lap-2024/crocodiles-crocodiles-everywhere/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/el-questro/)

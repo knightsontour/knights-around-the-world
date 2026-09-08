@@ -87,4 +87,4 @@ That night, our last night in Esperance (staying at the lovely RAC Esperance Hol
 So, a very nice way to end our very pleasant stay in Esperance. Next stop, Lucky Bay Beach on Cape Le Grand.
 
 ---
-← [← Previous](/travel/big-lap-2024/beautiful-albany/) · Contents · [Next →](/travel/big-lap-2024/lucky-bay-beach-and-cape-le-grand-national-park/)
+← [← Previous](/travel/big-lap-2024/beautiful-albany/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/lucky-bay-beach-and-cape-le-grand-national-park/)

@@ -41,4 +41,4 @@ It’s certainly disorienting at first to become nomadic, something western civi
 ![image_1742030796_976431986.webp](/assets/image_1742030796_976431986.webp)
 
 ---
-← [← Previous](/travel/big-lap-2024/weekly-weigh-ins/) · Contents · [Next →](/travel/big-lap-2024/yellow-water-billabong-amazing/)
+← [← Previous](/travel/big-lap-2024/weekly-weigh-ins/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/yellow-water-billabong-amazing/)

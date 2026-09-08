@@ -213,4 +213,4 @@ In terms of their offering …
 </table>
 
 ---
-← [← Previous](/travel/big-lap-2024/lucky-bay-beach-and-cape-le-grand-national-park/) · Contents · [Next →](/travel/big-lap-2024/kalgoorlie/)
+← [← Previous](/travel/big-lap-2024/lucky-bay-beach-and-cape-le-grand-national-park/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/kalgoorlie/)

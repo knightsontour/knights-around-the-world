@@ -61,4 +61,4 @@ We then headed to our hotel and checked in. We hadn't had any connectivity all d
 Word spread to the other rooms and everyone was very, very excited and happy for Katelyn! Larissa even brought down a bottle of champagne to our room to share with us to celebrate the special twist of fate. What a wonderful gesture and a lovely way to end an incredibly big (and great) day! 🍾😃
 
 ---
-← [← Previous](/travel/knights-around-the-world-2017-18/bryce-canyon-national-park/) · Contents · [Next →](/travel/knights-around-the-world-2017-18/the-grand-canyon/)
+← [← Previous](/travel/knights-around-the-world-2017-18/bryce-canyon-national-park/) · [Contents](/travel/knights-around-the-world-2017-18/) · [Next →](/travel/knights-around-the-world-2017-18/the-grand-canyon/)

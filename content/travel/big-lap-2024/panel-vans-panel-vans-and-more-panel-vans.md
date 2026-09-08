@@ -19,4 +19,4 @@ We shared Top of the Town Tourist Park in Stanthorpe (and the neighbouring Showg
 ![image_1742030793_853277970.webp](/assets/image_1742030793_853277970.webp)
 
 ---
-← [← Previous](/travel/big-lap-2024/on-the-road/) · Contents · [Next →](/travel/big-lap-2024/its-a-long-way-to-the-shop-if-you-want-a-sausage-roll/)
+← [← Previous](/travel/big-lap-2024/on-the-road/) · [Contents](/travel/big-lap-2024/) · [Next →](/travel/big-lap-2024/its-a-long-way-to-the-shop-if-you-want-a-sausage-roll/)
