@@ -1,8 +1,9 @@
 {{/* OVERRIDE of beautifulhugo _default/single.html.
-     Only change vs theme: the post-nav Prev/Next arrows + pager use
+     Changes vs theme: (1) the post-nav Prev/Next arrows + pager use
      swapped .NextInSection/.PrevInSection so "Previous"/"Next" follow
      book order (chapter weight ascending), not Hugo's reverse-chron
-     default. Trips are completed and meant to be read front-to-back. */}}
+     default. Trips are completed and meant to be read front-to-back.
+     (2) the doubled "← ←" arrow in the body footer nav is collapsed. */}}
 {{ define "main" }}
   <div class="container{{ if .Params.fullWidth }}-fluid{{ end }}" role="main">
     <div class="row">
@@ -10,7 +11,8 @@
         <article role="main" class="blog-post">
           {{ partial "github-buttons" . }}
           {{ partial "before_content.html" . }}
-          {{ .Content }}
+          {{/* The body footer nav reads "← [← Previous](…)": drop the stray first arrow. */}}
+          {{ .Content | replaceRE `←\s*(<a [^>]*>←)` "$1" | safeHTML }}
           {{ if and (eq .Type "recipe") .Params.recipe }}
             {{ partial "recipe.html" . }}
           {{ end }}

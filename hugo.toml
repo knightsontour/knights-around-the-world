@@ -6,6 +6,17 @@ DefaultContentLanguage = "en"
 # (e.g. Europe 2027), so their dates are intentionally in the future.
 buildFuture = true
 
+# Mount static/assets as Hugo assets too, so big photos can be resized
+# (layouts/_default/_markup/render-image.html, partials/post_preview.html).
+# Declaring a static mount replaces Hugo's default, so it is restated here.
+[module]
+  [[module.mounts]]
+    source = "static"
+    target = "static"
+  [[module.mounts]]
+    source = "static/assets"
+    target = "assets/assets"
+
 [pagination]
   pagerSize = 50
 

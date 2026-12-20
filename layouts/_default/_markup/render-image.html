@@ -1,0 +1,16 @@
+{{- /* Shrink big photos (e.g. full-size iPhone/camera JPEGs) for the web.
+     Only /assets/ JPEG/PNG images wider than 1600 px are resized; the small
+     webp files from older trips pass through untouched. The resized copy links
+     to the original, so tapping a photo still opens it full size.
+     /assets/ is mounted as a Hugo asset in hugo.toml ([module] mounts). */ -}}
+{{- $src := .Destination -}}
+{{- $img := "" -}}
+{{- if and (hasPrefix $src "/assets/") (findRE `(?i)\.(jpe?g|png)$` $src) -}}
+  {{- $img = resources.Get (strings.TrimPrefix "/" $src) -}}
+{{- end -}}
+{{- if and $img (gt $img.Width 1600) -}}
+  {{- $small := ($img.Filter images.AutoOrient).Resize "1600x q80" -}}
+  <a href="{{ $src }}"><img src="{{ $small.RelPermalink }}" width="{{ $small.Width }}" height="{{ $small.Height }}" alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }} loading="lazy"></a>
+{{- else -}}
+  <img src="{{ $src | safeURL }}" alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }}>
+{{- end -}}

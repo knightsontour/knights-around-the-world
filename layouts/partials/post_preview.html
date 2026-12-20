@@ -6,8 +6,15 @@
             {{ .Params.subtitle }}
         </h3>
         {{ end }}
-        {{ if .Params.image }}
-        <img src="{{ .Params.image | relURL }}" alt="{{ .Title }}" class="img-title" />
+        {{ with .Params.image }}
+        {{/* Shrink a big cover photo to thumbnail size; small images pass through. */}}
+        {{ $src := . | relURL }}
+        {{ if and (hasPrefix . "/assets/") (findRE `(?i)\.(jpe?g|png)$` .) }}
+          {{ with resources.Get (strings.TrimPrefix "/" .) }}
+            {{ if gt .Width 800 }}{{ $src = ((.Filter images.AutoOrient).Resize "800x q80").RelPermalink }}{{ end }}
+          {{ end }}
+        {{ end }}
+        <img src="{{ $src }}" alt="{{ $.Title }}" class="img-title" />
         {{ end }}
         {{ if .Params.video }}
         <video loop autoplay muted playsinline class="img-title">
@@ -23,6 +30,9 @@
         {{/* Plain-text excerpt only: strip embedded images so the cover thumbnail
              above isn't duplicated by photos inside the auto-summary. */}}
         {{ $summary := cond (ne .Params.summary nil) (.Params.summary | plainify) (.Summary | plainify | chomp) }}
+        {{/* A short post's auto-summary is the whole post, footer nav included.
+             Cut the trailing "← Previous · Contents · Next →" / "← Back to contents" line. */}}
+        {{ $summary = replaceRE `\s*(←\s*)+[^←]*?(Previous|Back to contents|Contents|Next)[^←]*$` "" $summary | safeHTML }}
         <p>{{ $summary }}</p>
         {{ if or .Truncated .Params.summary }}
         <a href="{{ .Permalink }}" class="post-read-more">[{{ i18n "readMore" }}]</a>
